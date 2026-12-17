@@ -192,7 +192,22 @@ h2 { font-size: 44px; line-height: 1.08; margin: 0; }
   padding-top: 84px;
   padding-bottom: 84px;
 }
-.points h2 { font-size: 52px; color: var(--naranja); margin: 0 0 22px; }
+.points h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.32em;
+  font-size: 52px;
+  line-height: 1;
+  color: var(--naranja);
+  margin: 0 0 22px;
+}
+.points h2 img {
+  height: 1.85em;
+  width: auto;
+  max-width: none;
+  border-radius: 4px;
+  flex: none;
+}
 .points p { font-size: 19px; line-height: 1.6; margin: 0 0 12px; color: #ece7e1; max-width: 30em; }
 .points .points-strong { font-size: 22px; color: #fff; }
 .points .small { font-size: 16px; color: #bdb7b0; margin-top: 18px; }

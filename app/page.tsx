@@ -168,7 +168,16 @@ export default function Home() {
           <div className="wrap points-in">
             <div className="points-text">
               <p className="eyebrow orange">Programa de lealtad</p>
-              <h2>Orange Puntos</h2>
+              <h2 className="points-title">
+                <Image
+                  src="/logo-orange.png"
+                  alt="Orange"
+                  width={1538}
+                  height={1170}
+                  sizes="(max-width: 760px) 120px, 160px"
+                />
+                <span>Puntos</span>
+              </h2>
               <p className="points-strong">
                 <b>Acumula el 8% de todas tus compras.</b>
               </p>
