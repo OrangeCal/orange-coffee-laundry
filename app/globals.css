@@ -194,19 +194,21 @@ h2 { font-size: 44px; line-height: 1.08; margin: 0; }
 }
 .points h2 {
   display: flex;
-  align-items: center;
-  gap: 0.32em;
+  align-items: baseline;
+  gap: 0.22em;
   font-size: 52px;
   line-height: 1;
   color: var(--naranja);
-  margin: 0 0 22px;
+  margin: 0 0 8px;
+  padding-bottom: 0.42em;
 }
 .points h2 img {
-  height: 1.85em;
+  height: 1.42em;
   width: auto;
   max-width: none;
-  border-radius: 4px;
   flex: none;
+  /* The swash sits below the script baseline; shift it onto the text baseline. */
+  transform: translateY(0.43em);
 }
 .points p { font-size: 19px; line-height: 1.6; margin: 0 0 12px; color: #ece7e1; max-width: 30em; }
 .points .points-strong { font-size: 22px; color: #fff; }

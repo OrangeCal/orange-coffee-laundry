@@ -1,6 +1,9 @@
 import Image from "next/image";
 
 const disponibilidadReforma = "https://gad.touchnpay.fr/es/public/material/406jkj1mqqcof6a";
+const whatsappUrl = "https://wa.me/529581110324";
+const phoneUrl = "tel:+529581110324";
+const phoneLabel = "+52 958 111 0324";
 
 const branches = [
   {
@@ -62,7 +65,7 @@ export default function Home() {
             <a href="#sucursales">Sucursales</a>
             <a href="#contacto">Contacto</a>
           </nav>
-          <a className="nav-wa" href="https://wa.me/529542180054">
+          <a className="nav-wa" href={whatsappUrl}>
             WhatsApp
           </a>
         </div>
@@ -80,7 +83,7 @@ export default function Home() {
               </p>
               <p className="trust-text">Desde 1952 ofreciendo experiencia en servicios de lavandería.</p>
               <div className="actions">
-                <a className="btn primary" href="https://wa.me/529542180054">
+                <a className="btn primary" href={whatsappUrl}>
                   WhatsApp
                 </a>
                 <a className="btn outline" href="#puntos">
@@ -170,11 +173,11 @@ export default function Home() {
               <p className="eyebrow orange">Programa de lealtad</p>
               <h2 className="points-title">
                 <Image
-                  src="/logo-orange.png"
+                  src="/orange-wordmark.png"
                   alt="Orange"
-                  width={1538}
-                  height={1170}
-                  sizes="(max-width: 760px) 120px, 160px"
+                  width={1411}
+                  height={640}
+                  sizes="(max-width: 760px) 150px, 200px"
                 />
                 <span>Puntos</span>
               </h2>
@@ -242,8 +245,8 @@ export default function Home() {
               <h2>Únete a la familia Orange</h2>
               <p>Escríbenos para promociones, horarios, sucursales y Orange Puntos.</p>
             </div>
-            <a className="btn dark" href="https://wa.me/529542180054">
-              954 218 0054
+            <a className="btn dark" href={phoneUrl}>
+              {phoneLabel}
             </a>
           </div>
         </section>
@@ -265,7 +268,7 @@ export default function Home() {
               <a href="https://www.instagram.com/orange.laundry.reforma" target="_blank" rel="noopener noreferrer">
                 Instagram
               </a>
-              <a href="https://wa.me/529542180054" target="_blank" rel="noopener noreferrer">
+              <a href={whatsappUrl} target="_blank" rel="noopener noreferrer">
                 WhatsApp
               </a>
             </div>
